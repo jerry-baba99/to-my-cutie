@@ -1,0 +1,6 @@
+{
+  "name": "To Suruchi",
+  "description": "A beautiful personalized interactive dedication page, photo gallery, poems, and love letter created especially for Suruchi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

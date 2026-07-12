@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Quicksand:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Quicksand", system-ui, -apple-system, sans-serif;
+  --font-caveat: "Caveat", cursive;
+  
+  --color-romantic-bg: #fff5f7;
+  --color-romantic-primary: #ff69b4;
+  --color-romantic-secondary: #ffb6c1;
+  --color-romantic-accent: #ff1493;
+  --color-romantic-dark: #6d4c41;
+  --color-romantic-border: #c46987;
+}
+
+body {
+  font-family: "Quicksand", system-ui, sans-serif;
+  background-color: #f1dce4;
+  margin: 0;
+  padding: 0;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
